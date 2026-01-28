@@ -1,0 +1,192 @@
+{
+  "lang_name": "Français",
+  "lang_code": "fr",
+  "lang_dir": "ltr",
+  
+  "header": {
+    "home": "Accueil",
+    "login": "Connexion",
+    "register": "Inscription",
+    "dashboard": "Tableau de bord",
+    "profile": "Profil",
+    "logout": "Déconnexion",
+    "language": "Langue"
+  },
+  
+  "footer": {
+    "copyright": "© 2026 JMS Pro. Tous droits réservés.",
+    "about": "À propos",
+    "contact": "Contact",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions d'utilisation"
+  },
+  
+  "hero": {
+    "title": "Connecter les talents aux opportunités",
+    "subtitle": "Une plateforme professionnelle de médiation d'emploi reliant les professionnels qualifiés aux employeurs à la recherche de talents",
+    "register": "S'inscrire maintenant",
+    "login": "Connexion",
+    "dashboard": "Aller au tableau de bord"
+  },
+  
+  "features": {
+    "title": "Pourquoi choisir JMS Pro?",
+    "subtitle": "Une solution complète pour l'appariement d'emploi et la médiation",
+    "feature1_title": "Recherche avancée",
+    "feature1_desc": "Trouvez les candidats parfaits en utilisant plusieurs critères de filtrage incluant la spécialité, le lieu et plus",
+    "feature2_title": "Médiation sécurisée",
+    "feature2_desc": "Toutes les communications sont médiées par notre équipe administrative pour assurer la sécurité et le professionnalisme",
+    "feature3_title": "Gestion de profil",
+    "feature3_desc": "Créez des profils complets avec téléchargement de CV et qualifications professionnelles"
+  },
+  
+  "search": {
+    "title": "Trouvez des professionnels qualifiés",
+    "subtitle": "Recherchez dans notre base de données de professionnels talentueux par plusieurs critères",
+    "specialization": "Spécialité",
+    "all_specializations": "-- Toutes les spécialités --",
+    "country": "Pays",
+    "all_countries": "-- Tous les pays --",
+    "gender": "Sexe",
+    "all_genders": "-- Tous --",
+    "male": "Homme",
+    "female": "Femme",
+    "search_button": "Rechercher des candidats",
+    "searching": "Recherche en cours...",
+    "no_results": "Aucun candidat trouvé",
+    "try_adjusting": "Essayez d'ajuster vos critères de recherche",
+    "found_count": "{count} candidat(s) trouvé(s)",
+    "cv_uploaded": "✓ CV téléchargé",
+    "no_cv": "Pas de CV",
+    "send_request": "Envoyer une demande d'entrevue",
+    "login_to_send": "Connectez-vous pour envoyer une demande"
+  },
+  
+  "how_it_works": {
+    "title": "Comment ça marche",
+    "subtitle": "Étapes simples pour se connecter et réussir",
+    "step1": "S'inscrire",
+    "step1_desc": "Créez votre compte en tant que demandeur d'emploi ou employeur",
+    "step2": "Compléter le profil",
+    "step2_desc": "Ajoutez vos qualifications, téléchargez CV ou publiez les exigences d'emploi",
+    "step3": "Rechercher et se connecter",
+    "step3_desc": "Trouvez des candidats ou recevez des demandes d'employeurs",
+    "step4": "Obtenir l'emploi",
+    "step4_desc": "Finalisez l'entrevue et commencez votre nouvelle opportunité"
+  },
+  
+  "cta": {
+    "ready": "Prêt à commencer?",
+    "join": "Rejoignez des milliers de professionnels et d'employeurs sur JMS Pro",
+    "create_account": "Créer un compte",
+    "login_account": "Se connecter à votre compte"
+  },
+  
+  "search_results": {
+    "qualifications": "Qualifications",
+    "resume": "CV",
+    "country": "Pays"
+  },
+  
+  "specializations": {
+    "software": "Développement logiciel",
+    "web": "Conception web",
+    "data": "Analyse de données",
+    "project": "Gestion de projet",
+    "marketing": "Marketing",
+    "sales": "Ventes",
+    "finance": "Finance",
+    "hr": "Ressources humaines",
+    "customer": "Service client",
+    "engineering": "Ingénierie",
+    "healthcare": "Soins de santé",
+    "education": "Éducation"
+  },
+  
+  "countries": {
+    "usa": "États-Unis",
+    "canada": "Canada",
+    "uk": "Royaume-Uni",
+    "australia": "Australie",
+    "germany": "Allemagne",
+    "france": "France",
+    "india": "Inde",
+    "pakistan": "Pakistan",
+    "uae": "Émirats arabes unis",
+    "saudi": "Arabie Saoudite",
+    "egypt": "Égypte",
+    "nigeria": "Nigéria",
+    "philippines": "Philippines",
+    "brazil": "Brésil",
+    "mexico": "Mexique"
+  },
+  
+  "messages": {
+    "success": "Succès",
+    "error": "Erreur",
+    "loading": "Chargement...",
+    "confirm": "Confirmer",
+    "cancel": "Annuler",
+    "send": "Envoyer",
+    "request_sent": "Demande d'entrevue envoyée avec succès!",
+    "already_requested": "Vous avez déjà envoyé une demande à ce candidat",
+    "login_required": "Vous devez être connecté",
+    "must_be_employer": "Seuls les employeurs peuvent envoyer des demandes d'entrevue",
+    "invalid_request": "Demande invalide"
+  },
+
+  "breadcrumb": {
+    "home": "Accueil",
+    "login": "Connexion",
+    "register": "Inscription",
+    "dashboard": "Tableau de bord",
+    "admin_dashboard": "Tableau de bord administrateur",
+    "employer_dashboard": "Tableau de bord employeur",
+    "job_seeker_dashboard": "Tableau de bord demandeur d'emploi",
+    "profile": "Profil",
+    "candidates": "Candidats",
+    "requests": "Demandes",
+    "users": "Utilisateurs",
+    "settings": "Paramètres",
+    "menu": "Menu",
+    "my_profile": "Mon Profil",
+    "edit_profile": "Modifier le Profil",
+    "my_requests": "Mes Demandes",
+    "interview_requests": "Demandes d'Entretien"
+  },
+
+  "pages": {
+    "login_title": "Connexion",
+    "login_desc": "Connectez-vous à votre compte JMS Pro",
+    "register_title": "Inscription",
+    "register_desc": "Créez un nouveau compte JMS Pro",
+    "admin_title": "Tableau de bord administrateur",
+    "admin_desc": "Gérer le système et médier les demandes",
+    "employer_title": "Tableau de bord employeur",
+    "employer_desc": "Trouver et se connecter avec les candidats",
+    "job_seeker_title": "Tableau de bord demandeur d'emploi",
+    "job_seeker_desc": "Gérer votre profil et opportunités"
+  },
+
+  "admin": {
+    "activate": "Activer",
+    "deactivate": "Désactiver",
+    "active": "Actif",
+    "inactive": "Inactif",
+    "delete": "Supprimer",
+    "delete_request": "Supprimer la demande",
+    "confirm_delete": "Êtes-vous sûr de vouloir supprimer ceci?",
+    "confirm_deactivate": "Êtes-vous sûr de vouloir désactiver cet utilisateur?",
+    "confirm_activate": "Êtes-vous sûr de vouloir activer cet utilisateur?",
+    "user_status": "Statut de l'utilisateur",
+    "request_deleted": "Demande supprimée avec succès",
+    "user_activated": "Utilisateur activé avec succès",
+    "user_deactivated": "Utilisateur désactivé avec succès",
+    "employer": "Employeur",
+    "job_seeker": "Demandeur d'emploi",
+    "status": "Statut",
+    "date": "Date",
+    "actions": "Actions",
+    "no_requests": "Aucune demande trouvée"
+  }
+}

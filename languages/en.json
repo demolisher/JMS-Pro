@@ -1,0 +1,192 @@
+{
+  "lang_name": "English",
+  "lang_code": "en",
+  "lang_dir": "ltr",
+  
+  "header": {
+    "home": "Home",
+    "login": "Login",
+    "register": "Register",
+    "dashboard": "Dashboard",
+    "profile": "Profile",
+    "logout": "Logout",
+    "language": "Language"
+  },
+  
+  "footer": {
+    "copyright": "© 2026 JMS Pro. All rights reserved.",
+    "about": "About Us",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  
+  "hero": {
+    "title": "Connect Talent with Opportunity",
+    "subtitle": "A professional job mediation platform connecting skilled professionals with employers seeking qualified talent",
+    "register": "Register Now",
+    "login": "Login",
+    "dashboard": "Go to Dashboard"
+  },
+  
+  "features": {
+    "title": "Why Choose JMS Pro?",
+    "subtitle": "A complete solution for job matching and mediation",
+    "feature1_title": "Advanced Search",
+    "feature1_desc": "Find the perfect candidates using multiple filter criteria including specialization, location, and more",
+    "feature2_title": "Secure Mediation",
+    "feature2_desc": "All communications are mediated through our admin team to ensure safety and professionalism",
+    "feature3_title": "Profile Management",
+    "feature3_desc": "Create comprehensive profiles with CV uploads and professional qualifications"
+  },
+  
+  "search": {
+    "title": "Find Qualified Professionals",
+    "subtitle": "Search our database of talented job seekers by multiple criteria",
+    "specialization": "Specialization",
+    "all_specializations": "-- All Specializations --",
+    "country": "Country",
+    "all_countries": "-- All Countries --",
+    "gender": "Gender",
+    "all_genders": "-- All Genders --",
+    "male": "Male",
+    "female": "Female",
+    "search_button": "Search Candidates",
+    "searching": "Searching candidates...",
+    "no_results": "No candidates found",
+    "try_adjusting": "Try adjusting your search criteria",
+    "found_count": "Found {count} Candidate(s)",
+    "cv_uploaded": "✓ CV Uploaded",
+    "no_cv": "No CV",
+    "send_request": "Send Interview Request",
+    "login_to_send": "Login to send request"
+  },
+  
+  "how_it_works": {
+    "title": "How It Works",
+    "subtitle": "Simple steps to connect and succeed",
+    "step1": "Register",
+    "step1_desc": "Create your account as a job seeker or employer",
+    "step2": "Complete Profile",
+    "step2_desc": "Add your qualifications, upload CV, or post job requirements",
+    "step3": "Search & Connect",
+    "step3_desc": "Find candidates or receive requests from employers",
+    "step4": "Get Hired",
+    "step4_desc": "Finalize the interview and begin your new opportunity"
+  },
+  
+  "cta": {
+    "ready": "Ready to Get Started?",
+    "join": "Join thousands of professionals and employers on JMS Pro",
+    "create_account": "Create Account",
+    "login_account": "Login to Your Account"
+  },
+  
+  "search_results": {
+    "qualifications": "Qualifications",
+    "resume": "Resume",
+    "country": "Country"
+  },
+  
+  "specializations": {
+    "software": "Software Development",
+    "web": "Web Design",
+    "data": "Data Analysis",
+    "project": "Project Management",
+    "marketing": "Marketing",
+    "sales": "Sales",
+    "finance": "Finance",
+    "hr": "Human Resources",
+    "customer": "Customer Service",
+    "engineering": "Engineering",
+    "healthcare": "Healthcare",
+    "education": "Education"
+  },
+  
+  "countries": {
+    "usa": "United States",
+    "canada": "Canada",
+    "uk": "United Kingdom",
+    "australia": "Australia",
+    "germany": "Germany",
+    "france": "France",
+    "india": "India",
+    "pakistan": "Pakistan",
+    "uae": "United Arab Emirates",
+    "saudi": "Saudi Arabia",
+    "egypt": "Egypt",
+    "nigeria": "Nigeria",
+    "philippines": "Philippines",
+    "brazil": "Brazil",
+    "mexico": "Mexico"
+  },
+  
+  "messages": {
+    "success": "Success",
+    "error": "Error",
+    "loading": "Loading...",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "send": "Send",
+    "request_sent": "Interview request sent successfully!",
+    "already_requested": "You have already sent a request to this candidate",
+    "login_required": "You must be logged in",
+    "must_be_employer": "Only employers can send interview requests",
+    "invalid_request": "Invalid request"
+  },
+
+  "breadcrumb": {
+    "home": "Home",
+    "login": "Login",
+    "register": "Register",
+    "dashboard": "Dashboard",
+    "admin_dashboard": "Admin Dashboard",
+    "employer_dashboard": "Employer Dashboard",
+    "job_seeker_dashboard": "Job Seeker Dashboard",
+    "profile": "Profile",
+    "candidates": "Candidates",
+    "requests": "Requests",
+    "users": "Users",
+    "settings": "Settings",
+    "menu": "Menu",
+    "my_profile": "My Profile",
+    "edit_profile": "Edit Profile",
+    "my_requests": "My Requests",
+    "interview_requests": "Interview Requests"
+  },
+
+  "pages": {
+    "login_title": "Login",
+    "login_desc": "Sign in to your JMS Pro account",
+    "register_title": "Register",
+    "register_desc": "Create a new JMS Pro account",
+    "admin_title": "Admin Dashboard",
+    "admin_desc": "Manage system and mediate requests",
+    "employer_title": "Employer Dashboard",
+    "employer_desc": "Find and connect with candidates",
+    "job_seeker_title": "Job Seeker Dashboard",
+    "job_seeker_desc": "Manage profile and opportunities"
+  },
+
+  "admin": {
+    "activate": "Activate",
+    "deactivate": "Deactivate",
+    "active": "Active",
+    "inactive": "Inactive",
+    "delete": "Delete",
+    "delete_request": "Delete Request",
+    "confirm_delete": "Are you sure you want to delete this?",
+    "confirm_deactivate": "Are you sure you want to deactivate this user?",
+    "confirm_activate": "Are you sure you want to activate this user?",
+    "user_status": "User Status",
+    "request_deleted": "Request deleted successfully",
+    "user_activated": "User activated successfully",
+    "user_deactivated": "User deactivated successfully",
+    "employer": "Employer",
+    "job_seeker": "Job Seeker",
+    "status": "Status",
+    "date": "Date",
+    "actions": "Actions",
+    "no_requests": "No requests found"
+  }
+}

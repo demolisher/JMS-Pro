@@ -1,0 +1,361 @@
+/* ===========================
+   TABLET DEVICES (768px and below)
+   =========================== */
+@media (max-width: 768px) {
+    
+    /* Navbar */
+    .nav-menu {
+        gap: 1rem;
+    }
+    
+    .nav-menu a {
+        font-size: 0.95rem;
+    }
+    
+    /* Hero Section */
+    .hero {
+        padding: 100px 20px;
+        min-height: 400px;
+    }
+    
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+    
+    .hero p {
+        font-size: 1.1rem;
+    }
+    
+    .hero-buttons {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .btn {
+        width: 100%;
+    }
+    
+    /* Section Headers */
+    .section-header h2 {
+        font-size: 2rem;
+    }
+    
+    .section-header p {
+        font-size: 1rem;
+    }
+    
+    /* Services Grid */
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .service-card {
+        padding: 2rem;
+    }
+    
+    /* Portfolio Grid */
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    /* Contact Section */
+    .contact-wrapper {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    /* Filter Buttons */
+    .filter-buttons {
+        gap: 0.5rem;
+    }
+    
+    .filter-btn {
+        padding: 8px 15px;
+        font-size: 0.9rem;
+    }
+    
+    /* Team Grid */
+    .team-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    /* Footer */
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+    
+    /* Sections Padding */
+    .services,
+    .portfolio,
+    .team,
+    .testimonials {
+        padding: 60px 20px;
+    }
+    
+}
+
+/* ===========================
+   MOBILE DEVICES (480px and below)
+   =========================== */
+@media (max-width: 480px) {
+    
+    /* Navbar */
+    .hamburger {
+        display: flex;
+    }
+    
+    .nav-menu {
+        position: absolute;
+        left: -100%;
+        top: 70px;
+        flex-direction: column;
+        background-color: var(--secondary-color);
+        width: 100%;
+        text-align: center;
+        transition: 0.3s;
+        gap: 0;
+        padding: 2rem 0;
+    }
+    
+    .nav-menu.active {
+        left: 0;
+    }
+    
+    .nav-menu li {
+        padding: 1rem 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    
+    /* Hero Section */
+    .hero {
+        padding: 80px 15px;
+        min-height: 350px;
+    }
+    
+    .hero h1 {
+        font-size: 1.8rem;
+        line-height: 1.3;
+    }
+    
+    .hero p {
+        font-size: 0.95rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    /* Section Headers */
+    .section-header h2 {
+        font-size: 1.5rem;
+    }
+    
+    .section-header p {
+        font-size: 0.95rem;
+    }
+    
+    .section-header h2::after {
+        width: 50px;
+    }
+    
+    /* Service Card */
+    .service-card {
+        padding: 1.5rem;
+    }
+    
+    .service-icon {
+        font-size: 2.5rem;
+    }
+    
+    .service-card h3 {
+        font-size: 1.1rem;
+    }
+    
+    /* Filter Buttons */
+    .filter-buttons {
+        gap: 0.5rem;
+        margin-bottom: 2rem;
+    }
+    
+    .filter-btn {
+        padding: 6px 12px;
+        font-size: 0.85rem;
+    }
+    
+    /* Form Elements */
+    .contact-form input,
+    .contact-form select,
+    .contact-form textarea {
+        padding: 10px 12px;
+        font-size: 1rem;
+    }
+    
+    .contact-form textarea {
+        resize: vertical;
+    }
+    
+    /* Team Card */
+    .team-card {
+        padding: 1.5rem;
+    }
+    
+    .team-avatar {
+        font-size: 3rem;
+    }
+    
+    /* Testimonials */
+    .testimonial-card {
+        padding: 1.5rem;
+    }
+    
+    .testimonial-content .message {
+        font-size: 1rem;
+    }
+    
+    /* Footer */
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .footer-column h4 {
+        font-size: 1.1rem;
+    }
+    
+    /* Contact Info */
+    .info-items {
+        gap: 1.5rem;
+    }
+    
+    .info-item h4 {
+        font-size: 1rem;
+    }
+    
+    .info-item p {
+        font-size: 0.95rem;
+    }
+    
+    /* Sections Padding */
+    .services,
+    .portfolio,
+    .team,
+    .testimonials,
+    .contact {
+        padding: 50px 15px;
+    }
+    
+    .hero-buttons {
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+    
+    /* Buttons */
+    .btn {
+        padding: 10px 20px;
+        font-size: 0.95rem;
+    }
+    
+}
+
+/* ===========================
+   SMALL MOBILE (320px and below)
+   =========================== */
+@media (max-width: 320px) {
+    
+    .hero h1 {
+        font-size: 1.5rem;
+    }
+    
+    .hero p {
+        font-size: 0.9rem;
+    }
+    
+    .section-header h2 {
+        font-size: 1.3rem;
+    }
+    
+    .service-card {
+        padding: 1rem;
+    }
+    
+    .service-icon {
+        font-size: 2rem;
+    }
+    
+    .team-avatar {
+        font-size: 2.5rem;
+    }
+    
+}
+
+/* ===========================
+   HIGH RESOLUTION SCREENS
+   =========================== */
+@media (min-width: 1200px) {
+    
+    .container {
+        max-width: 1200px;
+    }
+    
+    /* Hover Effects */
+    .service-card,
+    .portfolio-item,
+    .team-card,
+    .testimonial-card {
+        transition: all 0.3s ease;
+    }
+    
+}
+
+/* ===========================
+   PRINT STYLES
+   =========================== */
+@media print {
+    
+    .navbar,
+    .hero-buttons,
+    .slider-controls,
+    .filter-buttons {
+        display: none;
+    }
+    
+    body {
+        background: white;
+    }
+    
+    section {
+        page-break-inside: avoid;
+    }
+    
+}
+
+/* ===========================
+   DARK MODE SUPPORT
+   =========================== */
+@media (prefers-color-scheme: dark) {
+    
+    :root {
+        --light-bg: #2a2a2a;
+        --text-dark: #e0e0e0;
+        --text-light: #aaa;
+    }
+    
+    body {
+        background-color: #1a1a1a;
+    }
+    
+}
+
+/* ===========================
+   REDUCED MOTION
+   =========================== */
+@media (prefers-reduced-motion: reduce) {
+    
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+    
+}
